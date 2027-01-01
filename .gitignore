@@ -1,0 +1,5 @@
+/target
+*.manimproj
+*.mp4
+
+/.tools/
